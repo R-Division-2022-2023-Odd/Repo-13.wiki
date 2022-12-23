@@ -21,7 +21,7 @@ Pugh Chart
         2. More prone to the damages.
         3. Difficulty in the repair process of the machine.
   |DESIGNS| PORTABLE | 
-  |---------|--------|
+  |-------|----------|
   |X Y PLOTTER|-5|
   |TURTLE|5|
   |ROBOTIC ARM|0|
