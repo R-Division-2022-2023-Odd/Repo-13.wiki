@@ -23,7 +23,7 @@ Pugh Chart
   |DESIGNS| PORTABLE | 
   |---------|--------|
   |X Y PLOTTER|-5|
-  |TURTLE|0|5|
+  |TURTLE|5|
   |ROBOTIC ARM|0|
 * X Y PLOTTER : Portability of the x y plotter is the difficult as according to the blue print of the model submitted. 
 * TURTLE : Portability of this design is better than that of the datum because of its compact designing.
