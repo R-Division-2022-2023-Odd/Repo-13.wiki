@@ -1,17 +1,23 @@
-# 4.1 ESTABLISHING THE FUNCTIONS
-1. Display of pattern that is to be drawn.
-2. Sense of paper.
-3. Adjustable holder.
-4. Indications for the start, stop and processing of patterns.
-5. Alert system before start.
-6. Drawing of pattern.
+# 4.1 ESTABLISHING THE FUNCTIONS :
+|SL NO|FUNCTIONS FROM USER'S PERSPECTIVE|FUNCTIONS FROM DESIGNER'S PERSPECTIVE|
+|-----|-------------------------------|---------------------------------------|
+|01.| ON THE MACHINE|ON THE MACHINE|
+|02.|INDICATIONS|LED'S FOR INDICATION|
+|03.|INDICATION OF PAPER|PAPER SENSING|
+|04.|CONTROLS/INPUT|DISPLAY/BUTTON FOR ON/OFF AND SELECT THE PATTERM|
+|05.|PEN HOLDER|ADJUSTABLE PEN HOLDER|
+|06.|LESS VIBRATING|MORE STABILIZED FOR LESS VIBRATING AND CLEAN PATTERN|
+|07.|PORTABLE|EFFICIENT BATTERY SUPPLY|
+|08.|CHOOSE OF PATTERN|DISPLAY OF AVAILABLE PATTERNS|
+|09.|ACCURATE DRAWINGS|USE OF SUITABLE MOTORS|
 
-# 4.2 FUNCTION TREE
+
+#  4.2 FUNCTION TREE :
 ![Functions Tree](https://user-images.githubusercontent.com/120156473/209359138-41cd611a-1120-452c-8052-8d4aa92f7ed9.png)
 Function Tree
 
-# 4.3 MORPHOLOGY CHART
+#  4.3 MORPHOLOGY CHART :
 ![Screenshot (7)](https://user-images.githubusercontent.com/120156473/209361087-264d3af1-0073-4475-a18b-72ad1ef936b8.png)
 Morphology Chart
 
-# 4.4 GENERATED CONCEPTS
+# 4.4 GENERATED CONCEPTS :
