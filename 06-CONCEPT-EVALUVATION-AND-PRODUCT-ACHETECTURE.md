@@ -20,11 +20,12 @@ Pugh Chart
         1. Much sensetive design of models.
         2. More prone to the damages.
         3. Difficulty in the repair process of the machine.
-  |DESIGNS| PORTABLE | 
-  |-------|----------|
-  |X Y PLOTTER|-5|
-  |TURTLE|5|
-  |ROBOTIC ARM|0|
+|DESIGN|PORTABLE|
+|------|--------|
+|X Y PLOTTER|-5|
+|LINKAGE|+5|
+|ROBOTIC ARM|+5|
+  
 * X Y PLOTTER : Portability of the x y plotter is the difficult as according to the blue print of the model submitted. 
 * TURTLE : Portability of this design is better than that of the datum because of its compact designing.
 * ROBOTIC ARM : Its portability is as same as that of linkage because of the height adjustable system given in the model designing.
