@@ -3,7 +3,7 @@
 ## NEED STATEMENT: PATTERN DRAWING BOT
 
 
-### 3.1 QUESTION AND ANSWER
+# 3.1 QUESTION AND ANSWER
 TABLE 1:QUESTION AND ANSWERS
 |SL NO.|QUESTIONS|ANSWERS|OBJECTIVE/FUNCTION/CONSTRAINT|
 |------|---------|-------|-----------------------------|
@@ -23,10 +23,13 @@ TABLE 1:QUESTION AND ANSWERS
 |14|USER FRIENDLY|YES|OBJECTIVE|
 |15|NO OF PATTERN|TWO(2)|CONSTRAINT|
 
-|
+
+ ## 3.2 BASIC SURVEY AND REQUIREMENTS :
+|SL NO.|REUIREMENTS|
+|------|-----------|
 
 
-## 3.2 IDENTIFYING CLIENT'S OBJECTIVE :
+## 3.3 IDENTIFYING CLIENT'S OBJECTIVE :
 OBJETIVES IDENTIFIED
 |SL NO|OBJECTIVE|
 |-----|---------|
@@ -37,7 +40,7 @@ OBJETIVES IDENTIFIED
 |05.|User friendly|
 ## PROBLEM DEFINITION VERSION 1.1
 Design a pattern drawing bot which is portable, light weight. The device should be user friendly and semiautomatic with the better stability
-## 3.3 IDENTIFYING THE CLIENT'S CONSTRAINTS :
+## 3.4 IDENTIFYING THE CLIENT'S CONSTRAINTS :
 |SL NO|CONSTRAINTS|
 |-----|-----------|
 |01.|The budget should not exceed 5k Rs.|
@@ -47,7 +50,7 @@ Design a pattern drawing bot which is portable, light weight. The device should 
 |05.|Time should not exceed 3 months.|
 ## PROBLEM DEFINITION VERSION 1.2
 Design a pattern drawing bot which is portable, light weight. The device should be user friendly and semiautomatic with the better stability. The Pattern Drawing Bot should not exceed the area of 1.5* 1.5* 1.5 cubic feet of area and should not be more than 10kg of the weight. The budget should not exceed 5k Rupees and should be completed within 3months of the given time.
-## 3.4 ESTABLISHING THE CLIENT'S FUNCTIONS :
+## 3.5 ESTABLISHING THE CLIENT'S FUNCTIONS :
 |SL NO|FUNCTIONS|
 |-----|---------|
 |01.|Display of pattern that is to be drawn.|
