@@ -44,4 +44,6 @@ Pugh Chart
   |ROBOTIC ARM|-18|
 *  X Y PLOTTER gets the most stability because of its area of the occupation of its base for the process of the pattern drawing.
 * TURTLE AND ROBOTIC ARM gets equal in the minimum value because of the design, weight distribution and the arm instability problem respectively. 
+
+![Functions Tree](https://user-images.githubusercontent.com/120156473/209462259-0e0180aa-47b8-4c76-b267-9ed78e56da7e.png)
  
