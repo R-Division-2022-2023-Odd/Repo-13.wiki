@@ -17,3 +17,7 @@
 
 
 # 4.4 GENERATED CONCEPTS :
+### DESIGN 1:
+![FINAL DESIGN](https://user-images.githubusercontent.com/120156473/209671905-dbb31d4c-c086-4b55-9a71-5d6521a5b81b.jpg)
+### DESIGN 2:
+![DESIGN 1](https://user-images.githubusercontent.com/120156473/209672418-3c379d61-dae9-433d-bfad-a435d6c58503.jpg)
