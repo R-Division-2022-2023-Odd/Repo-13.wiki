@@ -20,11 +20,12 @@ Pugh Chart
         1. Much sensetive design of models.
         2. More prone to the damages.
         3. Difficulty in the repair process of the machine.
-|DESIGN|PORTABLE|
-|------|--------|
-|X Y PLOTTER|-5|
-|LINKAGE|+5|
-|ROBOTIC ARM|+5|
+
+  |DESIGN|PORTABLE|
+  |------|--------|
+  |X Y PLOTTER|-5|
+  |TURTLE|+5|
+  |ROBOTIC ARM|+5|
   
 * X Y PLOTTER : Portability of the x y plotter is the difficult as according to the blue print of the model submitted. 
 * TURTLE : Portability of this design is better than that of the datum because of its compact designing.
@@ -32,7 +33,7 @@ Pugh Chart
 |DESIGNS| LIGHT WEIGHT | 
   |---------|--------|
   |X Y PLOTTER|-3|
-  |TURTLE|0|3|
+  |TURTLE|3|
   |ROBOTIC ARM|-6|
 * TURTLE gets the lead of the compact design.
 * X Y PLOTTER  was in the negative because of its width it the model.
