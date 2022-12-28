@@ -17,11 +17,11 @@
 
 
 # 4.4 GENERATED CONCEPTS :
-### DESIGN 1:LINKAGE
+### DESIGN 1: LINKAGE
 ![FINAL DESIGN](https://user-images.githubusercontent.com/120156473/209677202-a76121ef-2067-4d0f-b062-e956252c359a.jpg)
-### DESIGN 2:XY PLOTTER
+### DESIGN 2: XY PLOTTER
 ![DESIGN 1](https://user-images.githubusercontent.com/120156473/209677532-22792234-72f1-4194-b45e-dbfe353355a9.jpg)
-### DESIGN 3:TURTLE
+### DESIGN 3: TURTLE
 ![1672155069995](https://user-images.githubusercontent.com/120156473/209688288-09f1f681-369e-49bb-b292-82d9f9f227ce.jpg)
-### DESIGN 4:ROBOTIC ARM
+### DESIGN 4: ROBOTIC ARM
 
