@@ -16,7 +16,7 @@
 ![New Flowchart](https://user-images.githubusercontent.com/120156473/209669383-18898a2c-d66e-415a-ab16-92ae995cee52.jpg)
 
 #  4.3 MORPHOLOGY CHART :
-![MORH1](https://user-images.githubusercontent.com/120156473/209669278-59edd4bd-8483-4efc-8266-210e8106b206.png)
+![MORH1](https://user-images.githubusercontent.com/120156473/209993148-ba3cedcf-1bc5-4a13-b8a6-3be4d4edc0e9.png)
 
 
 # 4.4 GENERATED CONCEPTS :
