@@ -50,6 +50,7 @@ Pugh Chart
 # 5.4 FUNCTION CLUSTER
 ![Functions Tree](https://user-images.githubusercontent.com/120156473/209674984-14d5054d-bcf3-43bf-8465-309ce959517c.png)
 # INTERACTION BETWEEN SYSTEM
+
 |INPUT UNIT|INDICATION UNIT|DRAWING UNIT|
 |----------|---------------|------------|
 |MATERIAL INTERACTION|    |![image](https://user-images.githubusercontent.com/120156473/209683083-365650ab-6c04-472a-ba37-1e851d2b4678.png)|
@@ -58,12 +59,18 @@ Pugh Chart
 |SPATIAL INTERACTION|  | ![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
 ### INTERACTION AMOUNG SUBSYSTEM DIAGRAM
 ![RUBBISH](https://user-images.githubusercontent.com/120156473/209684282-714be80a-ab4b-44f7-9f87-7cd92ac505b5.png)
-
-
-
-
-
-
+|INDICATION UNIT|INPUT UNIT|DRAWING UNIT|
+|---------------|----------|------------|
+|MATERIAL INTERACTION||![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
+|DATA INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
+|ENERGY INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
+|SPATIAL INTERACTION||![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
+|DRAWING UNIT|INPUT UNIT|INDICATION UNIT|
+|------------|----------|---------------|
+|MATERIAL INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)||
+|DATA INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
+|ENERGY INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
+|SPATIAL INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)||
 
 
 
