@@ -50,6 +50,7 @@ Pugh Chart
 # 5.4 FUNCTION CLUSTER
 ![Functions Tree](https://user-images.githubusercontent.com/120156473/209674984-14d5054d-bcf3-43bf-8465-309ce959517c.png)
 # INTERACTION BETWEEN SYSTEM
+### TABLE 1.1
 
 |INPUT UNIT|INDICATION UNIT|DRAWING UNIT|
 |----------|---------------|------------|
@@ -57,14 +58,16 @@ Pugh Chart
 |DATA INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683471-b32d2d05-85b5-465b-ace9-2a3d03e2579b.png)|![image](https://user-images.githubusercontent.com/120156473/209683524-299c7a4f-7a37-4885-b567-59ab781e3498.png)|
 |ENERGY INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683606-7c694ea6-7fdd-48ea-b4ea-861819325386.png)|![image](https://user-images.githubusercontent.com/120156473/209683637-d99d234d-e2fb-40e2-b272-2361fb1a1502.png)|
 |SPATIAL INTERACTION|  | ![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
-### INTERACTION AMOUNG SUBSYSTEM DIAGRAM
-![RUBBISH](https://user-images.githubusercontent.com/120156473/209684282-714be80a-ab4b-44f7-9f87-7cd92ac505b5.png)
+
+### TABLE 1.2
+
 |INDICATION UNIT|INPUT UNIT|DRAWING UNIT|
 |---------------|----------|------------|
 |MATERIAL INTERACTION||![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
 |DATA INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
 |ENERGY INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
 |SPATIAL INTERACTION||![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
+### TABLE 1.3
 |DRAWING UNIT|INPUT UNIT|INDICATION UNIT|
 |------------|----------|---------------|
 |MATERIAL INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)||
