@@ -22,6 +22,7 @@
 # 4.4 GENERATED CONCEPTS :
 ### DESIGN 1: LINKAGE BOT :
 ![FINAL DESIGN](https://user-images.githubusercontent.com/120156473/209677202-a76121ef-2067-4d0f-b062-e956252c359a.jpg)
+INTERNAL GEAR OF LINKAGE MECHANISM:![PBM](https://user-images.githubusercontent.com/120156473/210034650-86b5e91f-1232-4595-a1b4-ad3217de412d.jpg)
 ### DESIGN 2: XY PLOTTER :
 ![DESIGN 1](https://user-images.githubusercontent.com/120156473/209677532-22792234-72f1-4194-b45e-dbfe353355a9.jpg)
 ### DESIGN 3: TURTLE BOT :
