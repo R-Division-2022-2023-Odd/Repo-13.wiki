@@ -54,26 +54,26 @@ Pugh Chart
 
 |INPUT UNIT|INDICATION UNIT|DRAWING UNIT|
 |----------|---------------|------------|
-|MATERIAL INTERACTION|    |![image](https://user-images.githubusercontent.com/120156473/209683083-365650ab-6c04-472a-ba37-1e851d2b4678.png)|
-|DATA INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683471-b32d2d05-85b5-465b-ace9-2a3d03e2579b.png)|![image](https://user-images.githubusercontent.com/120156473/209683524-299c7a4f-7a37-4885-b567-59ab781e3498.png)|
-|ENERGY INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683606-7c694ea6-7fdd-48ea-b4ea-861819325386.png)|![image](https://user-images.githubusercontent.com/120156473/209683637-d99d234d-e2fb-40e2-b272-2361fb1a1502.png)|
-|SPATIAL INTERACTION|  | ![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
+|MATERIAL INTERACTION| ❌ | ✅ |
+|DATA INTERACTION| ✅ | ✅ |
+|ENERGY INTERACTION| ✅ | ✅ |
+|SPATIAL INTERACTION| ❌ | ✅ |
 
 ### TABLE 1.2
 
 |INDICATION UNIT|INPUT UNIT|DRAWING UNIT|
 |---------------|----------|------------|
-|MATERIAL INTERACTION||![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
-|DATA INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
-|ENERGY INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
-|SPATIAL INTERACTION||![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
+|MATERIAL INTERACTION|❌|✅|
+|DATA INTERACTION|✅| ✅ |
+|ENERGY INTERACTION|✅|✅|
+|SPATIAL INTERACTION| ❌ | ✅ |
 ### TABLE 1.3
 |DRAWING UNIT|INPUT UNIT|INDICATION UNIT|
 |------------|----------|---------------|
-|MATERIAL INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)||
-|DATA INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
-|ENERGY INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)|
-|SPATIAL INTERACTION|![image](https://user-images.githubusercontent.com/120156473/209683764-a6ca6477-f25a-4d76-adb7-6c04d98fb0b0.png)||
+|MATERIAL INTERACTION| ✅ | ❌ |
+|DATA INTERACTION| ✅ | ✅ |
+|ENERGY INTERACTION| ✅ | ✅ |
+|SPATIAL INTERACTION| ✅ | ❌|
 
 
 
