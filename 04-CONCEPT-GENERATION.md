@@ -13,7 +13,7 @@
 
 
 #  4.2 FUNCTION TREE :
-![New Flowchart](https://user-images.githubusercontent.com/120156473/209669383-18898a2c-d66e-415a-ab16-92ae995cee52.jpg)
+![New Flowchart](https://user-images.githubusercontent.com/120027181/211158688-52269d67-008a-483c-9999-4be114a60e51.png)
 
 #  4.3 MORPHOLOGY CHART :
 ![MORH1](https://user-images.githubusercontent.com/120156473/209993407-71855ca4-dc9e-4d84-b03c-e862d9087261.png)
