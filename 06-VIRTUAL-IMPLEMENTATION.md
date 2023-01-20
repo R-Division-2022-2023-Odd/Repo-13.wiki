@@ -15,11 +15,13 @@
 
 # 6.3 FLOW CHART
 ### Drawing unit
+![Screenshot_20230120_055619](https://user-images.githubusercontent.com/120156473/213679094-e1277573-e8ae-4340-825f-98b462f4bb3e.png)
 ### Indication unit
 ### Display
 
 # 6.4 BILLS OF MATERIALS (BOM)
 ### Drawing unit
+![Screenshot_20230120_055336](https://user-images.githubusercontent.com/120156473/213678618-8d777746-b0ff-44ba-a57a-a6e9e07dcce7.png)
 
 ### Indication unit
 ### Display
