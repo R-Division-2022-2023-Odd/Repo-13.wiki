@@ -22,6 +22,7 @@
 # 6.4 BILLS OF MATERIALS (BOM)
 ### Drawing unit
 ![Screenshot_20230120_055336](https://user-images.githubusercontent.com/120156473/213678618-8d777746-b0ff-44ba-a57a-a6e9e07dcce7.png)
+![Screenshot_20230120_055842](https://user-images.githubusercontent.com/120156473/213679595-21b431d5-4309-4d1e-a816-99d71c470a0e.png)
 
 ### Indication unit
 ### Display
