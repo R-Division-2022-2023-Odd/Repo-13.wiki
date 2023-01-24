@@ -27,12 +27,12 @@
 ### Indication unit
 ### Display
 
-# INTEGRATION
-### 6.6 3D MODEL
+#6.5 INTEGRATION
+### 6.51 3D MODEL
 ![Screenshot_20230124_080317](https://user-images.githubusercontent.com/120156473/214307924-cb6e3e7a-9080-4518-a16e-713a401e1d2e.png)
-### 6.7 CIRCUIT DIAGRAM
+### 6.52 CIRCUIT DIAGRAM
 
-### 6.8 FLOW CHART
+### 6.53 FLOW CHART
 ![Screenshot_20230124_082112](https://user-images.githubusercontent.com/120156473/214307839-972b58ba-632f-4620-8994-2a29a79728ac.png)
-### 6.9 BILL OF MATERIAL
+### 6.54 BILL OF MATERIAL
 ![Screenshot_20230124_081211](https://user-images.githubusercontent.com/120156473/214308066-0ae83daa-376a-4fd6-b606-81596e203bda.png)
