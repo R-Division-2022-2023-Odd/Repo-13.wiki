@@ -22,12 +22,17 @@
 # 6.4 BILLS OF MATERIALS (BOM)
 ### Drawing unit
 ![Screenshot_20230120_055336](https://user-images.githubusercontent.com/120156473/213678618-8d777746-b0ff-44ba-a57a-a6e9e07dcce7.png)
-![Screenshot_20230120_055842](https://user-images.githubusercontent.com/120156473/213679595-21b431d5-4309-4d1e-a816-99d71c470a0e.png)
+![Screenshot_20230124_082626](https://user-images.githubusercontent.com/120156473/214307227-398d850a-263c-428c-9d4e-9d83ddab0d79.png)
 
 ### Indication unit
 ### Display
 
+# INTEGRATION
+### 6.6 3D MODEL
+![Screenshot_20230124_080317](https://user-images.githubusercontent.com/120156473/214307924-cb6e3e7a-9080-4518-a16e-713a401e1d2e.png)
+### 6.7 CIRCUIT DIAGRAM
 
-# 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
-
-# 6.6 3D MODEL
+### 6.8 FLOW CHART
+![Screenshot_20230124_082112](https://user-images.githubusercontent.com/120156473/214307839-972b58ba-632f-4620-8994-2a29a79728ac.png)
+### 6.9 BILL OF MATERIAL
+![Screenshot_20230124_081211](https://user-images.githubusercontent.com/120156473/214308066-0ae83daa-376a-4fd6-b606-81596e203bda.png)
