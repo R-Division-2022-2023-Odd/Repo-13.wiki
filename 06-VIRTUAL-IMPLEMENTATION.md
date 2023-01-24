@@ -27,7 +27,8 @@
 ### Indication unit
 ### Display
 
-#6.5 INTEGRATION
+# INTEGRATION
+
 ### 6.51 3D MODEL
 ![Screenshot_20230124_080317](https://user-images.githubusercontent.com/120156473/214307924-cb6e3e7a-9080-4518-a16e-713a401e1d2e.png)
 ### 6.52 CIRCUIT DIAGRAM
