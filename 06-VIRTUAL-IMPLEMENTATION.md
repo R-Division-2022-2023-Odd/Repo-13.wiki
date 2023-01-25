@@ -32,6 +32,8 @@
 ### 6.51 3D MODEL
 ![Screenshot_20230124_080317](https://user-images.githubusercontent.com/120156473/214307924-cb6e3e7a-9080-4518-a16e-713a401e1d2e.png)
 ### 6.52 CIRCUIT DIAGRAM
+<img width="886" alt="circuit 1" src="https://user-images.githubusercontent.com/120027181/214483549-ed3889da-4a80-45cf-81d6-ebb6f5b5def4.png">
+
 
 ### 6.53 FLOW CHART
 ![Screenshot_20230124_082112](https://user-images.githubusercontent.com/120156473/214307839-972b58ba-632f-4620-8994-2a29a79728ac.png)
