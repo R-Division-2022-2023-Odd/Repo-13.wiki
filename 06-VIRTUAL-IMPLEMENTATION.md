@@ -4,20 +4,20 @@
 ### Indication unit
 
 
-### Display
+### Display(1840)
 
 # 6.2 CIRCUIT DIAGRAM
 ### Drawing unit(1833 and 1805)
 ![WhatsApp Image 2023-01-20 at 05 45 50](https://user-images.githubusercontent.com/120156473/213677665-2e0a5708-81ce-4267-ba7c-e03448280539.jpg)
 ### Indication unit
 
-### Display
+### Display(1840)
 
 # 6.3 FLOW CHART
 ### Drawing unit(1833 and 1805)
 ![Screenshot_20230120_055619](https://user-images.githubusercontent.com/120156473/213679094-e1277573-e8ae-4340-825f-98b462f4bb3e.png)
 ### Indication unit
-### Display
+### Display(1840)
 
 # 6.4 BILLS OF MATERIALS (BOM)
 ### Drawing unit(1833 and 1805)
@@ -25,7 +25,7 @@
 ![Screenshot_20230124_082626](https://user-images.githubusercontent.com/120156473/214307227-398d850a-263c-428c-9d4e-9d83ddab0d79.png)
 
 ### Indication unit
-### Display
+### Display(1840)
 
 # INTEGRATION
 
