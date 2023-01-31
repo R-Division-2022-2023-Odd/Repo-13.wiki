@@ -89,13 +89,19 @@ Power=0.08 Watt.
 |STEPPER MOTOR| 01 | 500mA |
 |SERVO MOTOR| 01 | 650mA |
 
-Total current = current for dc motor + current for stepper motor + current for servo motor.
-              = 300mA + 500mA + 650mA.
-              = 1450mA.
-After multiplying saftey factor = Total current*1.2.
+Total current  = current for dc motor + current for stepper motor + current for servo motor
+
+               = 300mA + 500mA + 650mA
+
+ TOTAL CURRENT = 1450mA
+
+After multiplying saftey factor = Total current*1.2
+
 Therefore Total current = 1740mA
-                        = 1.75 A.
-Therefore we will be using  dc adaptor of  12 V 2 A .
+
+Total current= 1.75 A.
+
+Therefore we will be using  dc adaptor of  12 V 2 A 
 
 # INTEGRATION
 
