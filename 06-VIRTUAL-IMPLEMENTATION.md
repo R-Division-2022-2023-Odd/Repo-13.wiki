@@ -7,12 +7,15 @@
 ### Display(1840)
 
 
+
 # 6.2 CIRCUIT DIAGRAM
 ### Drawing unit(1833 and 1805)
 ![WhatsApp Image 2023-01-20 at 05 45 50](https://user-images.githubusercontent.com/120156473/213677665-2e0a5708-81ce-4267-ba7c-e03448280539.jpg)
 ### Indication unit
 
-### Display(1840)
+### Display unit(1840)
+![Screenshot (15) nippu](https://user-images.githubusercontent.com/120027181/215666319-2bdf75dd-9b0a-4f98-9ed0-d16e50256a89.png)
+
 
 
 # 6.3 FLOW CHART
