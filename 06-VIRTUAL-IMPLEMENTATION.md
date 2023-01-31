@@ -2,6 +2,7 @@
 ### Drawing unit(1805 and 1833)
 ![Screenshot_20230120_053725](https://user-images.githubusercontent.com/120156473/213676024-47009c69-80c6-4cd4-9f75-5ac42ddf4eec.png)
 ### Indication unit
+![Screenshot (4)](https://user-images.githubusercontent.com/120151838/215671785-64dbb909-1f63-4019-b98b-67a98d10d6ef.png)
 
 
 ### Display unit (1840)
