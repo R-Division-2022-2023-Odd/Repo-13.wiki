@@ -83,7 +83,7 @@ Power=0.08 Watt.
 
 # BATTERY SIZING
 
-
+|Motors used|
 
 # INTEGRATION
 
