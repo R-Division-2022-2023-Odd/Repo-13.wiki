@@ -66,6 +66,7 @@ Therefore multiplying by safety factor 0.2 * 1.5
 
 Torque in (kg-cm) = 0.3 kg-cm.
 
+
 RPM that is selected by calculation is 1000rpm.
 
 But we are selecting 30RPM DC Motor because of the requirement of the low rotation per minute speed.
