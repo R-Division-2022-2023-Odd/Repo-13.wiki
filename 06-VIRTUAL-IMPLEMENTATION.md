@@ -38,6 +38,7 @@
 ![Screenshot_20230124_082626](https://user-images.githubusercontent.com/120156473/214307227-398d850a-263c-428c-9d4e-9d83ddab0d79.png)
 
 ### Indication unit(1824)
+![Screenshot (8)](https://user-images.githubusercontent.com/120176356/215689688-3ef1ad2b-dc92-424a-8fb7-f610eb71f2e3.png)
 
 ### Display unit (1840)
 ![Screenshot (4)](https://user-images.githubusercontent.com/120151838/215671332-fe946197-f3b1-496f-8833-ef207f8adc05.png)
