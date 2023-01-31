@@ -66,8 +66,9 @@ Therefore multiplying by safety factor 0.2 * 1.5
 
 Torque in (kg-cm) = 0.3 kg-cm.
 
+<img width="382" alt="dc motor specifiactions" src="https://user-images.githubusercontent.com/120027181/215746571-f11e4b6a-5b15-4a92-b414-d62a8a376662.png">
 
-RPM that is selected by calculation is 1000rpm.
+Hence from the source table ,**RPM that is selected by calculation is 1000rpm.**
 
 But we are selecting 30RPM DC Motor because of the requirement of the low rotation per minute speed.
 
@@ -81,6 +82,7 @@ Power = (2*pi*N*T)/60.
 Power=0.08 Watt.
 
 # BATTERY SIZING
+
 
 
 # INTEGRATION
