@@ -49,7 +49,25 @@ force = mass * acceleration due to gravity.
 Mass = volume * density of the material.
 In our project we are using a DC Motor.
 Mass of the material on DC = volume of the material on DC * density of the material used.
-Mass of the material on DC= (23.079 x 10^-6) * 
+Mass of the material on DC= (23.079 x 10^-6) * 1200 kg/m3
+Mass of the material on DC= 27694.8 x 10^-6 = 0.0276948kg
+Torque in (kg-cm) = 0.0276948 * 7
+Torque in (kg-cm) = 0.2 kg-cm.
+Therefore multiplying by safety factor 0.2 * 1.5
+Torque in (kg-cm) = 0.3 kg-cm.
+RPM that is selected by calculation is 1000rpm.
+
+But we are selecting 30RPM DC Motor because of the requirement of the low rotation per minute speed.
+
+force = 0.0276948kg * 9.8
+force = 0.2714 N
+
+Torque = 0.2714 * 7 * 10^-2 * 1.5 * 0.9 
+Torque = 0.0256 Nm .
+Power = (2*pi*N*T)/60.
+Power=0.08 Watt.
+
+
 # INTEGRATION
 
 ### 6.51 3D MODEL
