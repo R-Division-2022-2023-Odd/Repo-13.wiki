@@ -6,12 +6,14 @@
 
 ### Display(1840)
 
+
 # 6.2 CIRCUIT DIAGRAM
 ### Drawing unit(1833 and 1805)
 ![WhatsApp Image 2023-01-20 at 05 45 50](https://user-images.githubusercontent.com/120156473/213677665-2e0a5708-81ce-4267-ba7c-e03448280539.jpg)
 ### Indication unit
 
 ### Display(1840)
+
 
 # 6.3 FLOW CHART
 ### Drawing unit(1833 and 1805)
