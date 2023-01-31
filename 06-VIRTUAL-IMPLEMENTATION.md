@@ -70,7 +70,7 @@ Torque in (kg-cm) = 0.3 kg-cm.
 
 Hence from the source table ,**RPM that is selected by calculation is 1000rpm.**
 
-But we are selecting 30RPM DC Motor because of the requirement of the low rotation per minute speed.
+**But we are selecting 30RPM DC Motor because of the requirement of the low rotation per minute speed.**
 
 force = 0.0276948kg * 9.8
 
@@ -83,7 +83,8 @@ Power=0.08 Watt.
 
 # BATTERY SIZING
 
-|Motors used|
+|MOTORS USED| QUANTITY|LOAD CURRENT|
+|___________|_________|____________|
 
 # INTEGRATION
 
