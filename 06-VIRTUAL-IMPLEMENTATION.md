@@ -1,7 +1,9 @@
 # 6.1 3D MODELING
 ### Drawing unit(1805 and 1833)
 ![Screenshot_20230120_053725](https://user-images.githubusercontent.com/120156473/213676024-47009c69-80c6-4cd4-9f75-5ac42ddf4eec.png)
-### Indication unit
+### Indication unit(1824)
+
+![Screenshot (12)](https://user-images.githubusercontent.com/120176356/215838720-b12d385d-62ed-4685-8dcb-481798c38096.png)
 
 
 
