@@ -79,6 +79,8 @@ Torque = 0.0256 Nm .
 Power = (2*pi*N*T)/60.
 Power=0.08 Watt.
 
+# BATTERY SIZING
+
 
 # INTEGRATION
 
