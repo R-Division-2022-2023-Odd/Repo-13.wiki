@@ -5,6 +5,7 @@
 
 
 ### Display unit (1840)
+![nippu assembly](https://user-images.githubusercontent.com/120027181/215669584-beb8eab2-2b41-40bb-814c-61094485eed6.png)
 
 
 
