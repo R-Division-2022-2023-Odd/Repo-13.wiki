@@ -72,6 +72,13 @@ Hence from the source table ,**RPM that is selected by calculation is 1000rpm.**
 
 **But we are selecting 30RPM DC Motor because of the requirement of the low rotation per minute speed.**
 
+
+<img width="533" alt="servo spec" src="https://user-images.githubusercontent.com/120027181/215754785-d7ea6fdc-c363-4cda-b742-c53b06774bdf.png">
+
+As the stall torque of the machinism is 0.4 kg-cm and stall current 0f 650 mA.
+
+from the above source table = We are selecting the servo motor of Tower Pro SG-90.
+
 force = 0.0276948kg * 9.8
 
 force = 0.2714 N
