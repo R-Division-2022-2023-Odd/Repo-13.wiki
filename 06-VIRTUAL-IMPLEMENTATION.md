@@ -112,7 +112,7 @@ Therefore Total current = 1740mA
 
 Total current= 1.75 A.
 
-**Therefore we will be using  dc adaptor of  12 V 2 A **
+**Therefore we will be using  dc adaptor of  12 V 2 A.**
 
 # INTEGRATION
 
