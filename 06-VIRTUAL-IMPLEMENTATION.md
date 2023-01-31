@@ -77,15 +77,19 @@ Hence from the source table ,**RPM that is selected by calculation is 1000rpm.**
 
 As the stall torque of the machinism is 0.4 kg-cm and stall current 0f 650 mA.
 
-from the above source table = We are selecting the servo motor of Tower Pro SG-90.
+from the above source table = **We are selecting the servo motor of Tower Pro SG-90.**
+
 
 force = 0.0276948kg * 9.8
 
 force = 0.2714 N
 
 Torque = 0.2714 * 7 * 10^-2 * 1.5 * 0.9 
+
 Torque = 0.0256 Nm .
+
 Power = (2*pi*N*T)/60.
+
 Power=0.08 Watt.
 
 # BATTERY SIZING
