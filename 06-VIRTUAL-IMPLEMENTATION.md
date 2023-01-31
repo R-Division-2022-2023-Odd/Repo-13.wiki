@@ -43,7 +43,13 @@
 
 ### Display unit (1840)
 ![Screenshot (4)](https://user-images.githubusercontent.com/120151838/215671332-fe946197-f3b1-496f-8833-ef207f8adc05.png)
-
+# MOTOR SIZING 
+Torque = force * perpendicular distance.
+force = mass * acceleration due to gravity.
+Mass = volume * density of the material.
+In our project we are using a DC Motor.
+Mass of the material on DC = volume of the material on DC * density of the material used.
+Mass of the material on DC= (23.079 x 10^-6) * 
 # INTEGRATION
 
 ### 6.51 3D MODEL
