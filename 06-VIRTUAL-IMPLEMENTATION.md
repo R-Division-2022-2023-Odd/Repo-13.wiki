@@ -4,7 +4,7 @@
 ### Indication unit
 
 
-### Display(1840)
+### Display unit(1840)
 
 
 
@@ -22,7 +22,9 @@
 ### Drawing unit(1833 and 1805)
 ![Screenshot_20230120_055619](https://user-images.githubusercontent.com/120156473/213679094-e1277573-e8ae-4340-825f-98b462f4bb3e.png)
 ### Indication unit
-### Display(1840)
+### Display unit (1840)
+![nippu flowchart](https://user-images.githubusercontent.com/120027181/215666695-b0fd656d-42df-49e0-87d7-939d7940ff28.jpeg)
+
 
 # 6.4 BILLS OF MATERIALS (BOM)
 ### Drawing unit(1833 and 1805)
@@ -30,7 +32,7 @@
 ![Screenshot_20230124_082626](https://user-images.githubusercontent.com/120156473/214307227-398d850a-263c-428c-9d4e-9d83ddab0d79.png)
 
 ### Indication unit
-### Display(1840)
+### Display unit (1840)
 
 # INTEGRATION
 
