@@ -121,7 +121,7 @@ Total current= 1.75 A.
 ### 6.51 3D MODEL
 ![Screenshot_20230124_080317](https://user-images.githubusercontent.com/120156473/214307924-cb6e3e7a-9080-4518-a16e-713a401e1d2e.png)
 ### 6.52 CIRCUIT DIAGRAM
-<img width="886" alt="circuit 1" src="https://user-images.githubusercontent.com/120027181/214483549-ed3889da-4a80-45cf-81d6-ebb6f5b5def4.png">
+<img width="603" alt="circuit" src="https://user-images.githubusercontent.com/120027181/223005616-6b67c893-28d0-43e4-a9f8-e3164651d45d.png">
 
 
 ### 6.53 FLOW CHART
