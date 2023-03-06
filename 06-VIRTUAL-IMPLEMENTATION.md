@@ -15,7 +15,7 @@
 
 # 6.2 CIRCUIT DIAGRAM
 ### Drawing unit(1833 and 1805)
-![WhatsApp Image 2023-01-20 at 05 45 50](https://user-images.githubusercontent.com/120156473/213677665-2e0a5708-81ce-4267-ba7c-e03448280539.jpg)
+<img width="780" alt="circuit1" src="https://user-images.githubusercontent.com/120027181/223006165-ef2e0a68-2c98-4fef-87b6-c1e1df91e9e5.png">
 ### Indication unit(1824)
 ![Screenshot (7)](https://user-images.githubusercontent.com/120176356/215689968-fbaf10f3-69f7-41c8-990b-088a65529be0.png)
 
