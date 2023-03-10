@@ -1,6 +1,5 @@
 # EMBODIED ENERGY
-![WhatsApp Image 2023-03-10 at 00 47 11](https://user-images.githubusercontent.com/120156473/224234789-abaad3a4-c356-4ee9-879e-3bef9e0c394a.jpg)
-
+![WhatsApp Image 2023-03-08 at 03 01 52](https://user-images.githubusercontent.com/120156473/224251568-438eebc5-2b36-4931-b762-5bfb4170e993.jpg)
 
 
 Here is the alternate material suggested for the used material and the reduction in the embodied energy by using alternative material is calculated.
