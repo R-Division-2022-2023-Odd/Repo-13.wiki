@@ -45,6 +45,8 @@
 
 ### Display unit (1840)
 ![Screenshot (4)](https://user-images.githubusercontent.com/120151838/215671332-fe946197-f3b1-496f-8833-ef207f8adc05.png)
+# 6.5 MECHANISM AND RESOURCE SPECIFICATIONS
+![Screenshot 2023-03-18 111545](https://user-images.githubusercontent.com/120156473/226114798-4d57b0c3-b65c-4af1-9797-f88c1213330c.png)
 # MOTOR SIZING 
 Torque = force * perpendicular distance.
 
